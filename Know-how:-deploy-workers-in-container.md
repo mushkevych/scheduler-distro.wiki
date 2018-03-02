@@ -4,7 +4,7 @@ There are two ways a process can be deployed:
 * one or more processes per single container 
 * one or more processes per multiple containers
 
-### One Or More Processes Per Container
+### One Or More Processes Per Single Container
 
 After adding your process, register it at the **context** as described [here](https://github.com/mushkevych/scheduler/wiki/Know-how:-add-a-new-tree-and-process-to-the-Timetable).  
 Notice that **present_on_boxes** now identifies the docker container. Let's assign it to **z**:  
