@@ -29,7 +29,9 @@ Register it with the docker-compose.yml:
       - syn-rabbitmq-config
 ```
 
-Done! The only thing you need to do start the containers: `docker-compose build up -d`
+Done! The only thing left to do is start the containers: `docker-compose build up -d`
 
 ### One Or More Processes Per Container
-TBD
+Deployment model, where a single process is deployed in multiple containers is currently not supported.  
+Under the hood Process Supervisor stores its state in the DB, with primary key **(box_id, process_name)**. If the same process is running in multiple containers with the same **box_id** then Process Supervisor enters sharing violation condition: processes will be restarted continuously in all containers. 
+Solution is to introduce dynamic **box_id**. 
