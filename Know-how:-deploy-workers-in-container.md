@@ -38,7 +38,7 @@ CMD ["z", "Supervisor"]
 ```
 
 Register it with the docker-compose.yml:  
-```
+```yaml
   worker-z:
     # spawn worker Z in the Z container.
     container_name: worker-z
