@@ -4,7 +4,7 @@ Distro utilizes Docker & Docker-Compose to simplify deployments.
     >     sudo apt install docker docker-compose  
 
 1. Create volumes - filesystem locations shared between containers and the host OS  
-    >    sudo mkdir --mode=777 -p /var/log/synergy-scheduler  
+    >    sudo mkdir --mode=777 -p /var/log/synergy-distro  
 
 1. Start the distro  
     >    docker-compose up  
