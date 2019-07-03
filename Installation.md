@@ -19,5 +19,8 @@ For RabbitMQ management console navigate to:
 >    http://localhost:15672/  
 Default username/password is: `guest`/`guest`  
 
-To run MongoDB shell:
->    docker run -it --link syn-mongo:mongo --rm mongo:3 sh -c 'exec mongo "$MONGO_PORT_27017_TCP_ADDR:$MONGO_PORT_27017_TCP_PORT"'
+To attach to running MongoDB shell:
+>    docker run -it --link syn-mongodb:mongo --rm mongo:3 sh -c 'exec mongo "$MONGO_PORT_27017_TCP_ADDR:$MONGO_PORT_27017_TCP_PORT"'
+
+for instance:
+>    docker run -it --network=schedulerdistrogit_syn-network --link syn-mongodb:mongo --rm mongo:3 sh -c 'exec mongo syn-mongodb:27017'
