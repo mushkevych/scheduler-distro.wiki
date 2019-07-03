@@ -6,6 +6,9 @@ Distro utilizes Docker & Docker-Compose to simplify deployments.
 1. Create volumes - filesystem locations shared between containers and the host OS  
     >    sudo mkdir --mode=777 -p /var/log/synergy-distro  
 
+1. Provide settings_XXX.py, flow_XXX.py and context_XXX.py:
+    >    cp settings_dev.py configuration/
+
 1. Set SYN_ENVIRONMENT environment {dev|qa|prod} variable and start the distro:
     >    export SYN_ENVIRONMENT=dev; docker-compose up 
 
