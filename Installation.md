@@ -22,5 +22,3 @@ For RabbitMQ management console navigate to:
 >    http://localhost:15672/  
 Default username/password is: `guest`/`guest`  
 
-To attach DB shell to a running MongoDB container:
->    docker run -it --network=schedulerdistrogit_syn-network --link syn-mongodb:mongo --rm mongo:3 sh -c 'exec mongo syn-mongodb:27017'
