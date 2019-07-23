@@ -1,7 +1,7 @@
 # connect to running Scheduler container:
 `docker exec -it synergy-scheduler /bin/bash`
 
-# connect to running container:
+# connect to running Workers container:
 `docker exec -it synergy-workers /bin/bash`
 
 # open the mongodb shell:
