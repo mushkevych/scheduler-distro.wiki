@@ -6,7 +6,7 @@ Distro utilizes Docker & Docker-Compose.
 1. Build the environment:
     >    docker-compose build
 
-1. Degine environment {dev|qa|prod} and start the distro:
+1. Define environment {dev|qa|prod} and start the distro:
     >    ./scripts/tmux-distro-up.sh dev
 
 For Synergy Scheduler navigate to:  
