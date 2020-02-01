@@ -15,3 +15,9 @@ For Synergy Scheduler navigate to:
 For RabbitMQ management console navigate to:  
 >    http://localhost:15672/  
 Default username/password is: `guest`/`guest`  
+
+To attach to the TMUX session:
+>    tmux attach -t distro
+
+To detach from withing the TMUX session:
+>    ctrl+b d
